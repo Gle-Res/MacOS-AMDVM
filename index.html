@@ -240,6 +240,21 @@
             margin-top: 10px;
         }
 
+        /* 视频卡片内的下载按钮容器 (新增用于视频下方的按钮) */
+        .video-download-wrapper {
+            display: flex;
+            justify-content: center;
+            margin-top: 16px;
+            width: 100%;
+        }
+
+        .video-download-wrapper .btn {
+            max-width: 420px;
+            width: auto;
+            flex: 0 1 auto;
+            padding: 14px 36px;
+        }
+
         @media (max-width: 768px) {
             .glass-bar {
                 flex-direction: column;
@@ -256,6 +271,11 @@
             }
             .btn-group {
                 flex-direction: column;
+                align-items: center;
+            }
+            .video-download-wrapper .btn {
+                width: 100%;
+                max-width: 100%;
             }
         }
     </style>
@@ -286,7 +306,7 @@
             </div>
         </div>
 
-        <!-- 视频卡片 -->
+        <!-- 视频卡片 (内含下载按钮) -->
         <div class="card">
             <div class="section-header">
                 <i class="fas fa-video"></i>
@@ -298,13 +318,30 @@
                     您的浏览器不支持视频播放。
                 </video>
             </div>
-        </div>
-
-        <!-- 下载按钮卡片 -->
-        <div class="card" style="padding: 20px 28px;">
-            <div class="btn-group">
+            <!-- 下载按钮移至此卡片内、视频下方 -->
+            <div class="video-download-wrapper">
                 <a href="https://pan.baidu.com/s/1UGvuXtYn0d4TRiJj1ucxyw?pwd=mumj" target="_blank" class="btn btn-primary">
                     <i class="fas fa-cloud-download-alt"></i> 下载相关文件（提取码：mumj）
+                </a>
+            </div>
+        </div>
+
+        <!-- 新增: Apple ID登录报错解决卡片 -->
+        <div class="card">
+            <div class="section-header">
+                <i class="fas fa-apple-alt"></i>
+                <span>Apple ID登录报错解决</span>
+            </div>
+            <div class="media-wrapper video-box">
+                <video controls preload="metadata">
+                    <source src="https://gle-res.github.io/MacOS-AMDVM/Video.mp4" type="video/mp4">
+                    您的浏览器不支持视频播放。
+                </video>
+            </div>
+            <!-- 新卡片内的下载按钮 -->
+            <div class="video-download-wrapper" style="margin-top: 8px;">
+                <a href="https://pan.baidu.com/s/1YrE1m0fBpNScfXJEhfIHDw?pwd=i5qz" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-cloud-download-alt"></i> 下载相关文件（提取码：i5qz）
                 </a>
             </div>
         </div>
